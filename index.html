@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff4f6">
+  <title>A Little Apology For You ❤️</title>
+  <style>
+    :root { --pink:#e88aa5; --deep:#9e526d; --ink:#543d48; --paper:#fffafb; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; color:var(--ink); background:#fff8fa;
+      font-family: Georgia, "Times New Roman", serif; line-height:1.65;
+    }
+    .topbar {
+      position:sticky; top:0; z-index:5; display:flex; justify-content:center; gap:24px;
+      padding:12px; background:rgba(255,248,250,.9); backdrop-filter:blur(10px);
+      border-bottom:1px solid #f5dce4; font:14px Arial,sans-serif;
+    }
+    .topbar a { color:var(--deep); text-decoration:none; }
+    section { padding:88px 22px; }
+    .wrap { max-width:980px; margin:auto; }
+    .hero {
+      min-height:88vh; display:grid; place-items:center; text-align:center;
+      background:radial-gradient(circle at 20% 20%,#ffe1e9,transparent 35%),
+                 radial-gradient(circle at 80% 75%,#f9dce8,transparent 32%),#fff8fa;
+    }
+    .eyebrow { color:var(--deep); letter-spacing:3px; text-transform:uppercase; font:12px Arial,sans-serif; }
+    h1 { font-size:clamp(42px,8vw,76px); line-height:1.08; margin:18px 0; font-weight:normal; }
+    h2 { font-size:clamp(32px,5vw,48px); text-align:center; font-weight:normal; margin:0 0 14px; }
+    .lead { max-width:620px; margin:0 auto 28px; font-size:19px; }
+    .btn {
+      border:0; border-radius:999px; padding:14px 25px; cursor:pointer;
+      font: bold 14px Arial,sans-serif; transition:transform .2s, box-shadow .2s;
+    }
+    .btn:hover { transform:translateY(-2px); box-shadow:0 8px 20px #d88ba533; }
+    .primary { background:var(--pink); color:white; }
+    .soft { background:#f9e4eb; color:var(--deep); }
+    .center { text-align:center; }
+    .memories { background:#fff; }
+    .sub { text-align:center; margin:0 auto 34px; max-width:620px; color:#866b77; }
+    .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .photo-card {
+      padding:12px 12px 18px; background:white; box-shadow:0 8px 25px #8f526014;
+      transform:rotate(var(--tilt)); border:1px solid #f4e7eb;
+    }
+    .photo-card:nth-child(even) { --tilt:1.5deg; }
+    .photo-card:nth-child(odd) { --tilt:-1.5deg; }
+    .photo-card img { width:100%; height:230px; object-fit:cover; display:block; background:#f9e7ed; }
+    .photo-card p { text-align:center; margin:12px 0 0; font-style:italic; }
+    .letter-section { background:linear-gradient(145deg,#fff3f6,#fffafb); }
+    .letter {
+      max-width:720px; margin:30px auto 0; padding:clamp(24px,5vw,52px);
+      background:#fff; border:1px solid #f4dce5; box-shadow:0 14px 45px #9e526d12;
+      font-size:19px;
+    }
+    .letter p { margin:0 0 18px; }
+    .final { min-height:80vh; display:grid; place-items:center; background:#fff; text-align:center; }
+    .question-card {
+      width:min(100%,700px); padding:clamp(24px,5vw,55px); border-radius:28px;
+      background:#fff7f9; border:1px solid #f4dce5;
+    }
+    .question-card h2 { color:var(--deep); }
+    .buttons-area { position:relative; min-height:150px; display:flex; align-items:center; justify-content:center; gap:20px; }
+    #noBtn { position:relative; }
+    #yesBtn { position:relative; z-index:2; }
+    #success { display:none; margin-top:25px; font-size:21px; color:var(--deep); }
+    .heart { color:#e88aa5; font-size:28px; }
+    footer { text-align:center; padding:25px; color:#a18490; font:12px Arial,sans-serif; }
+    @media(max-width:700px) {
+      .gallery { grid-template-columns:repeat(2,1fr); gap:12px; }
+      .photo-card img { height:180px; }
+      .topbar { gap:14px; font-size:12px; }
+    }
+    @media(max-width:420px) {
+      .gallery { grid-template-columns:1fr 1fr; }
+      .photo-card { padding:8px 8px 14px; }
+      .photo-card img { height:145px; }
+      .buttons-area { gap:12px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar">
+    <a href="#home">Home</a><a href="#memories">Memories</a><a href="#letter">My apology</a><a href="#question">One question</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="heart">♡</div>
+      <div class="eyebrow">A little something, from me to you</div>
+      <h1>I owe you<br>an apology.</h1>
+      <p class="lead">I made this little corner of the internet because there are some things I want to say, and I hope you'll hear me out.</p>
+      <a class="btn primary" href="#memories" style="display:inline-block;text-decoration:none">Open my apology ↓</a>
+    </div>
+  </section>
+
+  <section class="memories" id="memories">
+    <div class="wrap">
+      <h2>Some memories I treasure</h2>
+      <p class="sub">A few moments that mean a lot to me. Replace these pictures with your own photos in the <strong>photos</strong> folder.</p>
+      <div class="gallery">
+        <div class="photo-card"><img src="photos/photo1.jpg" alt="Memory photo 1"><p>One of my favourite moments</p></div>
+        <div class="photo-card"><img src="photos/photo2.jpg" alt="Memory photo 2"><p>A memory I keep close</p></div>
+        <div class="photo-card"><img src="photos/photo3.jpg" alt="Memory photo 3"><p>A day worth remembering</p></div>
+        <div class="photo-card"><img src="photos/photo4.jpg" alt="Memory photo 4"><p>Something that makes me smile</p></div>
+        <div class="photo-card"><img src="photos/photo5.jpg" alt="Memory photo 5"><p>More memories with you</p></div>
+        <div class="photo-card"><img src="photos/photo6.jpg" alt="Memory photo 6"><p>And many more to come</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="letter-section" id="letter">
+    <div class="wrap">
+      <h2>From my heart to yours</h2>
+      <div class="letter">
+        <p>Hey you,</p>
+        <p>I want to sincerely apologise for what happened. I know that my words or actions hurt you, and I'm truly sorry. You didn't deserve to feel that way.</p>
+        <p>I'm not making this apology to dismiss how you feel or to ask you to forget what happened. I just want you to know that I understand I made a mistake, and I want to learn from it.</p>
+        <p>You matter to me, and so do your feelings. I'll try to show that through my actions, not just through words.</p>
+        <p>I'm sorry. ❤️</p>
+        <p style="text-align:right;margin-bottom:0"><em>With care,<br>[Your name]</em></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" id="question">
+    <div class="question-card">
+      <div class="heart">♡</div>
+      <div class="eyebrow">One last thing...</div>
+      <h2>Is my apology accepted?</h2>
+      <p class="sub">I hope it is. But whatever your answer, your feelings matter to me.</p>
+      <div class="buttons-area" id="buttonsArea">
+        <button class="btn primary" id="yesBtn">Yes ❤️</button>
+        <button class="btn soft" id="noBtn">No 😢</button>
+      </div>
+      <div id="success">Thank you for hearing me out. ❤️<br><span style="font-size:16px">You just made my day.</span></div>
+      <p id="noHint" style="font:12px Arial,sans-serif;color:#a18490">P.S. The No button is a little shy. 🙈</p>
+    </div>
+  </section>
+
+  <footer>Made with sincerity and a little hope. ♡</footer>
+
+  <script>
+    const noBtn = document.getElementById('noBtn');
+    const yesBtn = document.getElementById('yesBtn');
+    const area = document.getElementById('buttonsArea');
+    const success = document.getElementById('success');
+    const noHint = document.getElementById('noHint');
+    let noClicks = 0;
+
+    noBtn.addEventListener('click', () => {
+      noClicks++;
+      if (noClicks >= 5) {
+        noBtn.remove();
+        noHint.textContent = "Looks like that's enough No's... 🥺";
+        return;
+      }
+
+      // Move the button to a new spot inside the question card after each click.
+      const areaRect = area.getBoundingClientRect();
+      const maxX = Math.max(0, areaRect.width - noBtn.offsetWidth - 12);
+      const maxY = Math.max(0, areaRect.height - noBtn.offsetHeight - 12);
+      noBtn.style.position = 'absolute';
+      noBtn.style.left = (6 + Math.random() * maxX) + 'px';
+      noBtn.style.top = (6 + Math.random() * maxY) + 'px';
+      noBtn.style.transition = 'left .18s ease, top .18s ease';
+      noHint.textContent = `You clicked No ${noClicks} time${noClicks === 1 ? '' : 's'}... 🙈`;
+    });
+
+    yesBtn.addEventListener('click', () => {
+      success.style.display = 'block';
+      noBtn.remove();
+      noHint.textContent = '';
+      yesBtn.textContent = 'Accepted ❤️';
+      yesBtn.disabled = true;
+      yesBtn.style.opacity = '.85';
+    });
+  </script>
+</body>
+</html>
